@@ -1,5 +1,3 @@
-# Titanic---Machine-Learning-from-Disaster
-
 # Titanic - Machine Learning from Disaster
 
 A machine learning classification project built to predict passenger survival on the RMS Titanic using data from the [Kaggle Titanic Competition](https://kaggle.com).
